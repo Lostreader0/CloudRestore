@@ -1,0 +1,11 @@
+{
+  "size": 64,
+  "input": "RGB [0,1] + supplied opacity mask [0,1]",
+  "best_model": "unet",
+  "validation_cloud_mae": {
+    "autoencoder": 0.04462218191614535,
+    "unet": 0.03726790361298792,
+    "pix2pix": 0.037929429792275614
+  },
+  "synthetic_clouds": true
+}

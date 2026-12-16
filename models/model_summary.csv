@@ -1,0 +1,5 @@
+model,psnr,ssim,cloud_mae
+autoencoder,30.3061,0.8448,0.0427
+cloudy_baseline,13.1766,0.5158,0.3588
+pix2pix,32.0075,0.8884,0.0365
+unet,32.0486,0.8844,0.0359
